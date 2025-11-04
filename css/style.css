@@ -1,0 +1,1141 @@
+:root {
+  --mainColor: #149ddd;
+  --secondColor: #173b6c;
+  --thirdColor: #f5f8fd;
+}
+
+.text-mainColor {
+  color: var(--mainColor);
+}
+
+.text-secondColor {
+  color: #173b6c;
+}
+
+.bg-mainColor {
+  background-color: var(--mainColor);
+}
+
+.bg-thirdColor {
+  background-color: #f5f8fd;
+}
+
+.bg-secondColor {
+  background-color: #173b6c;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+aside .sidebar {
+  width: 22%;
+  background-color: #000;
+}
+
+.sidebar figure img {
+  border: 7px solid gray;
+}
+
+.sidebar ul.icons li i {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  background-color: transparent;
+  border: 1px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.sidebar ul.icons li i:hover {
+  background-color: var(--mainColor);
+}
+
+nav ul li i {
+  font-size: 18px;
+}
+
+nav ul li {
+  color: #fff;
+  opacity: 0.7;
+}
+
+nav ul li.active,
+nav ul li:hover {
+  opacity: 1;
+}
+
+nav ul li.active i,
+nav ul li:hover i {
+  color: var(--mainColor);
+}
+
+/*==== Arrow Up ====*/
+aside.arrowUp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--mainColor);
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  z-index: 9999;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+aside.arrowUp:hover {
+  background-color: #007acc;
+}
+
+/*==== Header ====*/
+header {
+  /* background-image: linear-gradient(#0004,#0004), url(../assets/images/hero-bg.jpg); */
+  background-image: linear-gradient(#0004, #0004),
+    url(../assets/photo_2023-06-23_15-24-13.jpg);
+  background-size: cover;
+  /* background-position: top; */
+  background-position: left;
+  height: 100vh;
+  background-attachment: fixed;
+}
+
+header h2 {
+  font-weight: 700;
+  font-size: 60px;
+}
+
+header p::after {
+  content: "";
+  animation: anim 10s infinite;
+  border-bottom: 3px solid var(--mainColor);
+  padding-bottom: 5px;
+}
+
+@keyframes anim {
+  0% {
+    content: "|";
+  }
+  1% {
+    content: "D|";
+  }
+  2% {
+    content: "De|";
+  }
+  3% {
+    content: "Dev|";
+  }
+  4% {
+    content: "Deve|";
+  }
+  5% {
+    content: "Devel|";
+  }
+  6% {
+    content: "Develo|";
+  }
+  7% {
+    content: "Develop|";
+  }
+  8% {
+    content: "Develope|";
+  }
+  9% {
+    content: "Developer|";
+  }
+  24% {
+    content: "Develope|";
+  }
+  25% {
+    content: "Develop|";
+  }
+  26% {
+    content: "Develo|";
+  }
+  27% {
+    content: "Devel|";
+  }
+  28% {
+    content: "Deve|";
+  }
+  29% {
+    content: "Dev|";
+  }
+  30% {
+    content: "De|";
+  }
+  31% {
+    content: "Des|";
+  }
+  32% {
+    content: "Desi|";
+  }
+  33% {
+    content: "Desig|";
+  }
+  34% {
+    content: "Design|";
+  }
+  35% {
+    content: "Designe|";
+  }
+  36% {
+    content: "Designer|";
+  }
+  56% {
+    content: "Designe|";
+  }
+  57% {
+    content: "Design|";
+  }
+  58% {
+    content: "Desig|";
+  }
+  59% {
+    content: "Desi|";
+  }
+  60% {
+    content: "Des|";
+  }
+  61% {
+    content: "De|";
+  }
+  62% {
+    content: "|";
+  }
+  63% {
+    content: "F|";
+  }
+  64% {
+    content: "Fr|";
+  }
+  65% {
+    content: "Fre|";
+  }
+  66% {
+    content: "Free|";
+  }
+  67% {
+    content: "Freel|";
+  }
+  68% {
+    content: "Freela|";
+  }
+  69% {
+    content: "Freelan|";
+  }
+  70% {
+    content: "Freelanc|";
+  }
+  71% {
+    content: "Freelance|";
+  }
+  72% {
+    content: "Freelancer|";
+  }
+  89% {
+    content: "Freelance|";
+  }
+  90% {
+    content: "Freelanc|";
+  }
+  91% {
+    content: "Freelan|";
+  }
+  92% {
+    content: "Freela|";
+  }
+  93% {
+    content: "Freel|";
+  }
+  94% {
+    content: "Free|";
+  }
+  95% {
+    content: "Fre|";
+  }
+  96% {
+    content: "Fr|";
+  }
+  98% {
+    content: "F|";
+  }
+  100% {
+    content: "|";
+  }
+}
+
+/*==== About ====*/
+.about {
+  /* position: absolute;
+    left: 22%; */
+  padding-left: 22%;
+}
+
+.about h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+/*==== Facts ====*/
+.fact {
+  padding-left: 22%;
+}
+
+.fact h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.fact .fact-area .count1::after {
+  content: "200";
+  animation: count1 3s;
+}
+
+@keyframes count1 {
+  2% {
+    content: "5";
+  }
+  5% {
+    content: "10";
+  }
+  7% {
+    content: "15";
+  }
+  10% {
+    content: "20";
+  }
+  12% {
+    content: "25";
+  }
+  15% {
+    content: "30";
+  }
+  17% {
+    content: "35";
+  }
+  20% {
+    content: "40";
+  }
+  22% {
+    content: "45";
+  }
+  25% {
+    content: "50";
+  }
+  27% {
+    content: "55";
+  }
+  30% {
+    content: "60";
+  }
+  32% {
+    content: "65";
+  }
+  35% {
+    content: "70";
+  }
+  37% {
+    content: "75";
+  }
+  40% {
+    content: "80";
+  }
+  42% {
+    content: "85";
+  }
+  45% {
+    content: "90";
+  }
+  47% {
+    content: "95";
+  }
+  50% {
+    content: "100";
+  }
+  52% {
+    content: "105";
+  }
+  55% {
+    content: "110";
+  }
+  57% {
+    content: "115";
+  }
+  60% {
+    content: "120";
+  }
+  62% {
+    content: "125";
+  }
+  65% {
+    content: "130";
+  }
+  67% {
+    content: "135";
+  }
+  70% {
+    content: "140";
+  }
+  72% {
+    content: "145";
+  }
+  75% {
+    content: "150";
+  }
+  77% {
+    content: "155";
+  }
+  80% {
+    content: "160";
+  }
+  82% {
+    content: "165";
+  }
+  85% {
+    content: "170";
+  }
+  87% {
+    content: "175";
+  }
+  90% {
+    content: "180";
+  }
+  92% {
+    content: "185";
+  }
+  95% {
+    content: "190";
+  }
+  97% {
+    content: "195";
+  }
+  100% {
+    content: "200";
+  }
+}
+.fact .fact-area .count2::after {
+  content: "300";
+  animation: count2 3s;
+}
+
+@keyframes count2 {
+  2% {
+    content: "5";
+  }
+  4% {
+    content: "10";
+  }
+  5% {
+    content: "15";
+  }
+  6% {
+    content: "20";
+  }
+  8% {
+    content: "25";
+  }
+  10% {
+    content: "30";
+  }
+  12% {
+    content: "35";
+  }
+  14% {
+    content: "40";
+  }
+  15% {
+    content: "45";
+  }
+  16% {
+    content: "50";
+  }
+  18% {
+    content: "55";
+  }
+  20% {
+    content: "60";
+  }
+  22% {
+    content: "65";
+  }
+  24% {
+    content: "70";
+  }
+  25% {
+    content: "75";
+  }
+  26% {
+    content: "80";
+  }
+  28% {
+    content: "85";
+  }
+  30% {
+    content: "90";
+  }
+  32% {
+    content: "95";
+  }
+  34% {
+    content: "100";
+  }
+  35% {
+    content: "105";
+  }
+  36% {
+    content: "110";
+  }
+  38% {
+    content: "115";
+  }
+  40% {
+    content: "120";
+  }
+  42% {
+    content: "125";
+  }
+  44% {
+    content: "130";
+  }
+  45% {
+    content: "135";
+  }
+  46% {
+    content: "140";
+  }
+  48% {
+    content: "145";
+  }
+  50% {
+    content: "150";
+  }
+  52% {
+    content: "155";
+  }
+  54% {
+    content: "160";
+  }
+  55% {
+    content: "165";
+  }
+  56% {
+    content: "170";
+  }
+  58% {
+    content: "175";
+  }
+  60% {
+    content: "180";
+  }
+  62% {
+    content: "185";
+  }
+  64% {
+    content: "190";
+  }
+  65% {
+    content: "195";
+  }
+  66% {
+    content: "200";
+  }
+  68% {
+    content: "205";
+  }
+  70% {
+    content: "210";
+  }
+  72% {
+    content: "215";
+  }
+  74% {
+    content: "220";
+  }
+  75% {
+    content: "225";
+  }
+  76% {
+    content: "230";
+  }
+  78% {
+    content: "235";
+  }
+  80% {
+    content: "240";
+  }
+  82% {
+    content: "245";
+  }
+  84% {
+    content: "250";
+  }
+  85% {
+    content: "255";
+  }
+  86% {
+    content: "260";
+  }
+  88% {
+    content: "265";
+  }
+  90% {
+    content: "270";
+  }
+  92% {
+    content: "275";
+  }
+  94% {
+    content: "280";
+  }
+  95% {
+    content: "285";
+  }
+  96% {
+    content: "290";
+  }
+  98% {
+    content: "295";
+  }
+  100% {
+    content: "300";
+  }
+}
+.fact .fact-area .count3::after {
+  content: "400";
+  animation: count3 3s;
+}
+
+@keyframes count3 {
+  2% {
+    content: "0";
+  }
+  5% {
+    content: "10";
+  }
+  7% {
+    content: "20";
+  }
+  10% {
+    content: "30";
+  }
+  12% {
+    content: "40";
+  }
+  15% {
+    content: "50";
+  }
+  17% {
+    content: "60";
+  }
+  20% {
+    content: "70";
+  }
+  22% {
+    content: "80";
+  }
+  25% {
+    content: "90";
+  }
+  27% {
+    content: "100";
+  }
+  30% {
+    content: "110";
+  }
+  32% {
+    content: "120";
+  }
+  35% {
+    content: "130";
+  }
+  37% {
+    content: "140";
+  }
+  40% {
+    content: "150";
+  }
+  42% {
+    content: "160";
+  }
+  45% {
+    content: "170";
+  }
+  47% {
+    content: "180";
+  }
+  50% {
+    content: "190";
+  }
+  52% {
+    content: "200";
+  }
+  55% {
+    content: "210";
+  }
+  57% {
+    content: "220";
+  }
+  60% {
+    content: "230";
+  }
+  62% {
+    content: "240";
+  }
+  65% {
+    content: "250";
+  }
+  67% {
+    content: "260";
+  }
+  70% {
+    content: "270";
+  }
+  72% {
+    content: "280";
+  }
+  75% {
+    content: "290";
+  }
+  77% {
+    content: "300";
+  }
+  80% {
+    content: "310";
+  }
+  82% {
+    content: "320";
+  }
+  85% {
+    content: "330";
+  }
+  87% {
+    content: "340";
+  }
+  90% {
+    content: "350";
+  }
+  92% {
+    content: "360";
+  }
+  95% {
+    content: "370";
+  }
+  97% {
+    content: "380";
+  }
+  98% {
+    content: "390";
+  }
+  100% {
+    content: "400";
+  }
+}
+.fact .fact-area .count4::after {
+  content: "500";
+  animation: count4 3s;
+}
+
+@keyframes count4 {
+  0% {
+    content: "0";
+  }
+  2% {
+    content: "10";
+  }
+  4% {
+    content: "20";
+  }
+  5% {
+    content: "30";
+  }
+  6% {
+    content: "40";
+  }
+  8% {
+    content: "50";
+  }
+  10% {
+    content: "60";
+  }
+  12% {
+    content: "70";
+  }
+  14% {
+    content: "80";
+  }
+  15% {
+    content: "90";
+  }
+  16% {
+    content: "100";
+  }
+  18% {
+    content: "110";
+  }
+  20% {
+    content: "120";
+  }
+  22% {
+    content: "130";
+  }
+  24% {
+    content: "140";
+  }
+  25% {
+    content: "150";
+  }
+  26% {
+    content: "160";
+  }
+  28% {
+    content: "170";
+  }
+  30% {
+    content: "180";
+  }
+  32% {
+    content: "190";
+  }
+  34% {
+    content: "200";
+  }
+  35% {
+    content: "210";
+  }
+  36% {
+    content: "220";
+  }
+  38% {
+    content: "230";
+  }
+  40% {
+    content: "240";
+  }
+  42% {
+    content: "250";
+  }
+  44% {
+    content: "260";
+  }
+  45% {
+    content: "270";
+  }
+  46% {
+    content: "280";
+  }
+  48% {
+    content: "290";
+  }
+  50% {
+    content: "300";
+  }
+  52% {
+    content: "310";
+  }
+  54% {
+    content: "320";
+  }
+  55% {
+    content: "330";
+  }
+  60% {
+    content: "340";
+  }
+  65% {
+    content: "350";
+  }
+  70% {
+    content: "360";
+  }
+  73% {
+    content: "370";
+  }
+  76% {
+    content: "380";
+  }
+  80% {
+    content: "390";
+  }
+  83% {
+    content: "400";
+  }
+  85% {
+    content: "410";
+  }
+  87% {
+    content: "420";
+  }
+  89% {
+    content: "430";
+  }
+  91% {
+    content: "440";
+  }
+  92% {
+    content: "450";
+  }
+  94% {
+    content: "460";
+  }
+  95% {
+    content: "470";
+  }
+  96% {
+    content: "480";
+  }
+  98% {
+    content: "490";
+  }
+  100% {
+    content: "500";
+  }
+}
+
+/*==== Skills ====*/
+.skills {
+  padding-left: 22%;
+}
+
+.skills h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+/*==== Resume ====*/
+.resume {
+  padding-left: 22%;
+}
+
+.resume h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.resume .resume-item h4::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -24px;
+  width: 15px;
+  height: 15px;
+  border: 2px solid var(--secondColor);
+  border-radius: 50px;
+  background-color: #fff;
+  z-index: 999;
+}
+
+.resume .resume-item::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 20px;
+  width: 2px;
+  height: 100%;
+  background-color: var(--secondColor);
+}
+
+.resume .resume-item time {
+  background-color: #e4edf9;
+  padding: 3px 20px;
+}
+
+/*==== Portfolio ====*/
+.portfolio {
+  padding-left: 22%;
+}
+
+.portfolio h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.portfolio .nav-pills {
+  --bs-nav-pills-border-radius: unset;
+  --bs-nav-pills-link-active-color: var(--mainColor);
+  --bs-nav-pills-link-active-bg: unset;
+  background-color: #fff;
+  width: fit-content;
+  margin: auto;
+  border-radius: 20px;
+}
+
+.portfolio .nav {
+  --bs-nav-link-color: unset;
+  --bs-nav-link-hover-color: unset;
+}
+
+.portfolio .layer {
+  position: absolute;
+  bottom: -30%;
+  left: 0;
+  right: 0;
+  transition: 0.5s;
+}
+
+.portfolio .portfolio-item:hover .layer {
+  bottom: 0;
+}
+
+.portfolio .portfolio-item {
+  transition: 0.5s;
+}
+
+.portfolio .portfolio-item:hover {
+  filter: brightness(0.5);
+}
+
+/*==== Services ====*/
+.service {
+  padding-left: 22%;
+}
+
+.service h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.service .icon span {
+  font-size: 25px;
+  display: inline-block;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--mainColor);
+  border-radius: 50%;
+  background-color: var(--mainColor);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.service .col:hover span {
+  background-color: #fff;
+  color: var(--mainColor);
+}
+
+.service .icon-details h3 {
+  cursor: pointer;
+}
+
+.service .icon-details h3:hover {
+  color: var(--mainColor);
+}
+
+/*==== Testimonial ====*/
+.testimonial {
+  padding-left: 22%;
+}
+
+.testimonial h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.testimonial blockquote::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 30px;
+  height: 30px;
+  background-color: #fff;
+}
+
+.testimonial .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--mainColor) !important;
+  margin-top: 50px;
+  border-top: unset;
+  border-bottom: unset;
+  background-color: var(--mainColor);
+  margin-inline: 8px;
+}
+
+.testimonial carousel-indicators [data-bs-target] {
+  background-color: var(--mainColor);
+}
+
+/*==== contact ====*/
+.contact {
+  padding-left: 22%;
+}
+
+.contact h2::after {
+  content: "";
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--mainColor);
+}
+
+.contact ul i {
+  font-size: 20px;
+  color: var(--mainColor);
+  transition: 0.1s;
+}
+
+.contact ul li:hover i {
+  color: #fff;
+}
+
+.contact ul span {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #dff3fc;
+  transition: 0.1s;
+}
+
+.contact ul li:hover span {
+  background-color: var(--mainColor);
+}
